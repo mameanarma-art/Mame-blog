@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ሙሐመድ አብዱልራዛቅ - የግል መገለጫ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* CSS እዚህ ይጀምራል - Dark Mode Settings */
+
+        :root {
+            /* ቀለሞች */
+            --bg-color: #1C1C1C; /* ጥቁር ግራጫ ዳራ */
+            --text-color: #FFFFFF; /* ነጭ ጽሑፍ */
+            --accent-orange: #FF8800; /* ዋና ትኩረት */
+            --accent-cyan: #00FFFF; /* ሁለተኛ ትኩረት */
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* ራስጌ (Header/Navigation) */
+        header {
+            background: #000000;
+            padding: 1em 5%;
+            text-align: center;
+        }
+
+        nav a {
+            color: var(--text-color);
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 700;
+        }
+
+        /* ዋናው ገጽ (Home Section) */
+        .hero {
+            padding: 4em 5%;
+            text-align: center;
+        }
+
+        .hero h1 {
+            color: var(--accent-orange);
+            font-size: 2.5em;
+        }
+
+        .hero h2 {
+            color: var(--accent-cyan);
+            font-weight: 400;
+        }
+        
+        /* አግኙኝ (Contact Section) */
+        .contact-info {
+            background-color: #252525; /* ከዳራው ትንሽ የጨለመ */
+            padding: 2em 5%;
+        }
+
+        .contact-info table {
+            width: 100%;
+            max-width: 600px;
+            margin: 0 auto;
+            border-collapse: collapse;
+            margin-bottom: 2em; /* ከፎርሙ በፊት ያለው ክፍተት */
+        }
+
+        .contact-info th, .contact-info td {
+            padding: 10px;
+            border-bottom: 1px solid #444;
+            text-align: left;
+        }
+
+        .contact-info th {
+            color: var(--accent-orange);
+            font-weight: 700;
+        }
+        
+        /* ኮዱን ለመስጠት የተዘጋጀ ክፍል */
+        .code-example {
+            background-color: #000000;
+            padding: 1em;
+            overflow-x: auto;
+            border-radius: 5px;
+            font-family: 'Fira Code', 'Source Code Pro', monospace;
+            color: var(--accent-cyan);
+        }
+
+        /* የፎርሙ ስታይል */
+        .contact-form {
+            max-width: 500px; 
+            margin: 0 auto; 
+            padding: 20px; 
+            background-color: #2D2D2D; 
+            border-radius: 8px;
+        }
+
+        .contact-form label {
+            display: block; 
+            margin-bottom: 5px; 
+            color: var(--text-color);
+        }
+
+        .contact-form input[type="text"], 
+        .contact-form input[type="email"], 
+        .contact-form textarea {
+            width: 100%; 
+            padding: 10px; 
+            border: 1px solid #444; 
+            background-color: #383838; 
+            color: var(--text-color); 
+            border-radius: 4px;
+        }
+
+        .contact-form textarea {
+            resize: vertical; /* ርዝመቱን ብቻ እንዲቀይር */
+        }
+
+        .contact-form button[type="submit"] {
+            width: 100%; 
+            padding: 10px; 
+            background-color: var(--accent-orange); 
+            color: #000000; 
+            border: none; 
+            border-radius: 4px; 
+            cursor: pointer; 
+            font-size: 1.1em; 
+            font-weight: 700;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#home">🏠 መነሻ ገጽ</a>
+            <a href="#about">👤 ስለ እኔ</a>
+            <a href="#contact">📞 አግኙኝ</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>ሙሐመድ አብዱልራዛቅ ኩመል</h1>
+        <h2>HTML እና CSS ጀማሪ ኮደር | ፈጣሪ እና ችግር ፈቺ</h2>
+        <img src="[እዚህ ቦታ ላይ የፈጠርነውን የምስል ፋይል ስም ያስገቡ]" alt="ሙሐመድ ኮድ ሲያደርግ" style="max-width: 90%; height: auto; margin: 20px auto; border-radius: 10px;">
+        
+        <p>ኮድ ማድረግ እና ችግሮችን መፍታት የሚወድ የ13 ዓመት ወጣት ኮደር ነኝ። በአሁኑ ጊዜ በኤችቲኤምኤል (HTML) እና ሲኤስኤስ (CSS) ላይ እሰራለሁ።</p>
+        <a href="#about" style="background-color:var(--accent-orange); color:#000000; padding: 10px 20px; text-decoration:none; display: inline-block; margin-top: 20px; border-radius: 5px; font-weight: 700;">ስለ እኔ የበለጠ ይወቁ</a>
+    </section>
+
+    <section id="about" style="padding: 2em 5%;">
+        <h2>👤 ስለ ሙሐመድ</h2>
+        
+        <h3>ማን ነኝ?</h3>
+        <p>ሙሐመድ አብዱልራዛቅ ኩመል እባላለሁ። ገና በ13 ዓመቴ ኮዲንግን (Coding) እና ቴክኖሎጂን በፍቅር መማር የጀመርኩ ወጣት ነኝ። የተወለድኩት አዲስ አበባ ሲሆን፣ አሁን የምኖረው ደግሞ ቴሮ አካባቢ ነው።</p>
+        
+        <h3>ችሎታዎቼ</h3>
+        <ul style="list-style-type: square; color: var(--accent-cyan);">
+            <li style="color: var(--text-color);">HTML (መሰረታዊ)</li>
+            <li style="color: var(--text-color);">CSS (መሰረታዊ)</li>
+            <li style="color: var(--text-color);">ችግር ፈቺ (Problem Solving)</li>
+            <li style="color: var(--text-color);">እግር ኳስ መጫወት</li>
+        </ul>
+        
+        <h3>የኮድ ምሳሌ</h3>
+        <pre class="code-example">
+&lt;h1 style="color: #FF8800;"&gt;እንኳን ደህና መጡ!&lt;/h1&gt;
+&lt;p&gt;ይህ የሙሐመድ የግል ገጽ ነው።&lt;/p&gt;
+        </pre>
+    </section>
+
+    <section id="contact" class="contact-info">
+        <h2>📞 አግኙኝ</h2>
+        <table>
+            <tr>
+                <th>ስልክ ቁጥር</th>
+                <td>0942424203</td>
+            </tr>
+            <tr>
+                <th>ኢሜይል</th>
+                <td><a href="mailto:lop778992@gmail.com" style="color: var(--accent-cyan);">lop778992@gmail.com</a></td>
+            </tr>
+            <tr>
+                <th>ቴሌግራም</th>
+                <td><a href="https://t.me/anarfi_1" style="color: var(--accent-cyan);">@anarfi_1</a></td>
+            </tr>
+            <tr>
+                <th>ቲክቶክ</th>
+                <td>a.narfi</td>
+            </tr>
+            <tr>
+                <th>መገኛ</th>
+                <td>አዲስ አበባ፣ ቴሮ አካባቢ - መስጊድ አቅራቢያ</td>
+            </tr>
+            <tr>
+                <th>ቴሌግራም QR</th>
+                <td>[እዚህ ቦታ ላይ የቴሌግራም QR ኮድ ምስል ማስቀመጥ]</td>
+            </tr>
+        </table>
+
+        <h3 style="text-align: center; margin-top: 2em; color: var(--accent-orange);">መልዕክት ይላኩልኝ</h3>
+        
+        <form action="#" method="POST" class="contact-form">
+            
+            <div style="margin-bottom: 15px;">
+                <label for="name">ስምዎ:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div style="margin-bottom: 15px;">
+                <label for="email">ኢሜይልዎ:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div style="margin-bottom: 15px;">
+                <label for="message">መልዕክት:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            
+            <button type="submit">መልዕክት ላክ</button>
+
+        </form>
+        </section>
+
+</body>
+</html>
